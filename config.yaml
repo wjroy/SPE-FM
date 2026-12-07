@@ -1,0 +1,11 @@
+hyperparameters: spefm/hyperparameters.yaml
+data:
+  csv: data/settlement.csv
+  date_column: date
+  node_prefix: DB
+  split: [0.4, 0.1, 0.5]
+  context: 8
+  horizon: 1
+model:
+  backbone_weights: weights/model.safetensors
+  device: auto
